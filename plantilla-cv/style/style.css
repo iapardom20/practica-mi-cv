@@ -37,7 +37,7 @@ body {
   height: 140px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid #182b70;
+  border: 3px solid #954416;
   flex-shrink: 0;
 }
 
@@ -75,7 +75,7 @@ body {
 .cv-section h2 {
   margin: 0 0 0.5rem;
   font-size: 1.1rem;
-  color: #081751;
+  color: #954416;
   border-bottom: 1px solid #e0e0e0;
   padding-bottom: 0.25rem;
 }
@@ -103,5 +103,5 @@ body {
 }
 
 .btn-contact:hover {
-  background: #005a3c;
+  background: #954416;
 }
